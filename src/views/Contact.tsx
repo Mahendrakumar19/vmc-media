@@ -138,10 +138,10 @@ const Contact = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
           <div className="max-w-3xl mx-auto text-center animate-fade-in">
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-primary mb-4 md:mb-6">
-              Let's Grow Your Business Together
+              Let&apos;s Grow Your Business Together
             </h1>
             <p className="text-sm sm:text-base md:text-lg text-muted-foreground">
-              Have a project in mind? We're here to help you unlock your brand's full potential.
+              Have a project in mind? We&apos;re here to help you unlock your brand&apos;s full potential.
             </p>
           </div>
         </div>
@@ -387,7 +387,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <h3 className="text-lg sm:text-xl font-bold text-foreground mb-1">Office Hours</h3>
-                      <p className="text-xs sm:text-sm text-muted-foreground">We're available during these times</p>
+                      <p className="text-xs sm:text-sm text-muted-foreground">We&apos;re available during these times</p>
                     </div>
                   </div>
                   <div className="space-y-2.5 sm:space-y-3 text-sm sm:text-base">
