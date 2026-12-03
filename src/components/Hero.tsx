@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useState, useEffect, useCallback } from "react";
 import Link from 'next/link';
 import { 
-  Megaphone, 
+  // Megaphone, // Temporarily paused with Digital Marketing
   Bot, 
   Activity, 
   TrendingUp 
@@ -33,7 +33,8 @@ interface SlideData {
 const slides: SlideData[] = [
   // Slide 1 (Image 2 from user upload)
   {
-    badge: "DIGITAL MARKETING • DATA-DRIVEN GROWTH",
+    // badge: "DIGITAL MARKETING • DATA-DRIVEN GROWTH", // Temporarily paused
+    badge: "AI AUTOMATION • DATA-DRIVEN GROWTH",
     headlineLine1: "Digital Growth.",
     headlineLine2: "Powered by AI.",
     description: "At VMC Media, we help businesses attract more customers, generate qualified leads, and automate customer engagement through performance-driven marketing and proprietary AI solutions.",
@@ -73,11 +74,12 @@ const slides: SlideData[] = [
 ];
 
 const featurePills = [
-  {
-    title: "Digital Marketing",
-    icon: Megaphone,
-    href: "/digital-marketing"
-  },
+  // Temporarily paused - Digital Marketing
+  // {
+  //   title: "Digital Marketing",
+  //   icon: Megaphone,
+  //   href: "/digital-marketing"
+  // },
   {
     title: "AI Chatbots",
     icon: Bot,
@@ -214,9 +216,9 @@ const Hero = () => {
 
           </div>
 
-          {/* Bottom 4 Feature Pills Strip */}
+          {/* Bottom Feature Pills Strip (3 cols while Digital Marketing is paused; was md:grid-cols-4) */}
           <div className="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-slate-100 dark:border-slate-800/60">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 lg:gap-0 items-center">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 lg:gap-0 items-center">
               {featurePills.map((pill, idx) => {
                 const IconComponent = pill.icon;
                 return (

@@ -36,7 +36,8 @@ export default function AIChatWidget() {
     {
       id: "welcome-1",
       sender: "bot",
-      text: "👋 Hi! I'm VMC Media's AI Growth Consultant. How can I help scale your customer acquisition, AI automation, or digital marketing today?",
+      // text: "👋 Hi! I'm VMC Media's AI Growth Consultant. How can I help scale your customer acquisition, AI automation, or digital marketing today?",
+      text: "👋 Hi! I'm VMC Media's AI Growth Consultant. How can I help scale your customer acquisition, AI automation, or technology solutions today?",
       timestamp: "Just now",
       actions: [
         { label: "🤖 AI Voicebots & Calling", action: "ask_voicebot" },

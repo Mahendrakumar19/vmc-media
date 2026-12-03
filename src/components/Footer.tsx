@@ -28,7 +28,8 @@ const Footer = () => {
               />
             </Link>
             <p className="text-xs text-white/80 leading-relaxed max-w-sm">
-              Digital Marketing and AI-powered customer engagement solutions helping businesses attract, engage and grow.
+              {/* Digital Marketing and AI-powered customer engagement solutions helping businesses attract, engage and grow. */}
+              AI-powered customer engagement and technology solutions helping businesses attract, engage and grow.
             </p>
             <div className="pt-1 text-xs text-white/70 space-y-2">
               <div className="flex items-start gap-2">
@@ -43,7 +44,7 @@ const Footer = () => {
             <h4 className="text-xs font-bold text-white mb-3.5 uppercase tracking-wider">Quick Links</h4>
             <ul className="space-y-2 text-xs text-white/80">
               <li><Link href="/" className="hover:text-[#2cd1a1] transition-colors font-semibold">Home</Link></li>
-              <li><Link href="/services" className="hover:text-[#2cd1a1] transition-colors font-semibold">Digital Marketing</Link></li>
+              {/* <li><Link href="/services" className="hover:text-[#2cd1a1] transition-colors font-semibold">Digital Marketing</Link></li> */}
               <li><Link href="/ai-solutions/ai-chatbot" className="hover:text-[#2cd1a1] transition-colors font-semibold">AI Solutions</Link></li>
               <li><a href="#industries" className="hover:text-[#2cd1a1] transition-colors font-semibold">Industries</a></li>
               <li><Link href="/about" className="hover:text-[#2cd1a1] transition-colors font-semibold">About Us</Link></li>

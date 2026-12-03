@@ -16,7 +16,8 @@ export default function LocalSEOStrip() {
               Regional Presence
             </div>
             <h3 className="text-2xl font-bold text-white">
-              Best Digital Marketing Agency Across India
+              {/* Best Digital Marketing Agency Across India */}
+              Best AI Automation &amp; Growth Agency Across India
             </h3>
           </div>
           

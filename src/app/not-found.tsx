@@ -4,8 +4,10 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 
 export const metadata = {
-  title: '404 - Page Not Found | VMC Media Digital Marketing',
-  description: 'Page not found. Return to VMC Media homepage or contact our digital marketing experts for assistance with your project.',
+  // title: '404 - Page Not Found | VMC Media Digital Marketing',
+  title: '404 - Page Not Found | VMC Media',
+  // description: 'Page not found. Return to VMC Media homepage or contact our digital marketing experts for assistance with your project.',
+  description: 'Page not found. Return to VMC Media homepage or contact our experts for assistance with your project.',
   alternates: {
     canonical: 'https://www.vmcmedia.in/404',
   },

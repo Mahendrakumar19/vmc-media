@@ -59,6 +59,7 @@ export const VMC_KNOWLEDGE_BASE: VMCKnowledgeItem[] = [
       { label: "Request WhatsApp Demo", action: "open_modal" }
     ]
   },
+  /* Temporarily paused - Digital Marketing
   {
     category: "Digital Marketing - Overview",
     keywords: ["digital marketing", "marketing services", "online marketing", "growth marketing", "lead generation"],
@@ -69,6 +70,7 @@ export const VMC_KNOWLEDGE_BASE: VMCKnowledgeItem[] = [
       { label: "Get Growth Assessment", action: "open_modal" }
     ]
   },
+  */
   {
     category: "Google Ads & PPC",
     keywords: ["google ads", "ppc", "pay per click", "search ads", "adwords", "pmax", "performance max"],
@@ -160,7 +162,8 @@ export function findBestKnowledgeAnswer(query: string): VMCKnowledgeItem {
     category: "General Inquiry",
     keywords: [],
     title: "How Can We Help You Grow?",
-    response: "Thank you for reaching out to VMC Media! We specialize in Performance Digital Marketing (PPC, SEO, SMM), Autonomous AI Voicebots, custom AI Chatbots, and the AIWA WhatsApp CRM platform.\n\nWould you like to speak directly with one of our growth strategists, or explore a specific service?",
+    // response: "Thank you for reaching out to VMC Media! We specialize in Performance Digital Marketing (PPC, SEO, SMM), Autonomous AI Voicebots, custom AI Chatbots, and the AIWA WhatsApp CRM platform.\n\nWould you like to speak directly with one of our growth strategists, or explore a specific service?",
+    response: "Thank you for reaching out to VMC Media! We specialize in Autonomous AI Voicebots, custom AI Chatbots, Technology Solutions (Web, Mobile, Custom Software), and the AIWA WhatsApp CRM platform.\n\nWould you like to speak directly with one of our growth strategists, or explore a specific solution?",
     actions: [
       { label: "Connect with Our Experts", action: "open_modal" },
       { label: "Explore AI Solutions", href: "/ai-solutions" },

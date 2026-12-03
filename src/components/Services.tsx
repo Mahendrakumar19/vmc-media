@@ -40,6 +40,7 @@ const services = [
     color: "bg-accent",
     link: "/services/cro",
   },
+  /* Temporarily paused - Digital Marketing
   {
     icon: Globe,
     title: "Digital Marketing & Growth",
@@ -47,6 +48,7 @@ const services = [
     color: "bg-accent",
     link: "/services/web-development",
   },
+  */
   {
     icon: PenTool,
     title: "Branding & Design",

@@ -150,7 +150,7 @@ const Header = () => {
               />
             </NavLink>
 
-            {/* Digital Marketing Link */}
+            {/* Digital Marketing Link - Temporarily paused
             <NavLink
               to="/services"
               className={`font-bold px-1 py-2 text-sm tracking-wide relative group transition-colors ${
@@ -164,6 +164,7 @@ const Header = () => {
                 }`} 
               />
             </NavLink>
+            */}
 
             {/* AI Solutions Dropdown */}
             <div
@@ -428,6 +429,7 @@ const Header = () => {
                 <span>Home</span>
               </NavLink>
 
+              {/* Digital Marketing Link - Temporarily paused
               <NavLink
                 to="/services"
                 className={`font-bold py-2.5 px-3 rounded-lg text-sm transition-all flex items-center justify-between ${
@@ -439,6 +441,7 @@ const Header = () => {
               >
                 <span>Digital Marketing</span>
               </NavLink>
+              */}
 
               {/* Responsive Collapsible AI Solutions */}
               <div className={`rounded-lg border overflow-hidden transition-all ${

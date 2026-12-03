@@ -20,17 +20,22 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: 'VMC Media | Digital Marketing & AI Automation',
-  description: 'VMC Media combines digital marketing, AI chatbots, AI voicebots and lead automation to help businesses generate, engage and convert more customers.',
+  // title: 'VMC Media | Digital Marketing & AI Automation',
+  title: 'VMC Media | AI Automation & Technology Solutions',
+  // description: 'VMC Media combines digital marketing, AI chatbots, AI voicebots and lead automation to help businesses generate, engage and convert more customers.',
+  description: 'VMC Media combines AI chatbots, AI voicebots, lead automation and custom technology solutions to help businesses generate, engage and convert more customers.',
   authors: [{ name: 'VMC Media' }],
-  keywords: ['AI Automation', 'AI Chatbot', 'AI Voicebot', 'AI Lead Qualification', 'Lead Generation', 'Sales Automation', 'WhatsApp Automation', 'Conversational AI', 'CRM Integration', 'Appointment Booking', 'digital marketing', 'SEO services', 'content marketing', 'social media marketing', 'PPC advertising'],
+  // keywords: ['AI Automation', 'AI Chatbot', 'AI Voicebot', 'AI Lead Qualification', 'Lead Generation', 'Sales Automation', 'WhatsApp Automation', 'Conversational AI', 'CRM Integration', 'Appointment Booking', 'digital marketing', 'SEO services', 'content marketing', 'social media marketing', 'PPC advertising'],
+  keywords: ['AI Automation', 'AI Chatbot', 'AI Voicebot', 'AI Lead Qualification', 'Lead Generation', 'Sales Automation', 'WhatsApp Automation', 'Conversational AI', 'CRM Integration', 'Appointment Booking', 'Web Development', 'Mobile App Development', 'Custom Software'],
   metadataBase: new URL('https://www.vmcmedia.in'),
   alternates: {
     canonical: 'https://www.vmcmedia.in/',
   },
   openGraph: {
-    title: 'VMC Media | Digital Marketing & AI Automation',
-    description: 'VMC Media combines digital marketing, AI chatbots, AI voicebots and lead automation to help businesses generate, engage and convert more customers.',
+    // title: 'VMC Media | Digital Marketing & AI Automation',
+    title: 'VMC Media | AI Automation & Technology Solutions',
+    // description: 'VMC Media combines digital marketing, AI chatbots, AI voicebots and lead automation to help businesses generate, engage and convert more customers.',
+    description: 'VMC Media combines AI chatbots, AI voicebots, lead automation and custom technology solutions to help businesses generate, engage and convert more customers.',
     type: 'website',
     locale: 'en_IN',
     url: 'https://www.vmcmedia.in',
@@ -40,14 +45,17 @@ export const metadata: Metadata = {
         url: 'https://www.vmcmedia.in/about-vmc-agency.png',
         width: 1200,
         height: 630,
-        alt: 'VMC Media - Digital Marketing & AI Automation Agency',
+        // alt: 'VMC Media - Digital Marketing & AI Automation Agency',
+        alt: 'VMC Media - AI Automation & Technology Solutions Agency',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'VMC Media | Digital Marketing & AI Automation',
-    description: 'VMC Media combines digital marketing, AI chatbots, AI voicebots and lead automation to help businesses generate, engage and convert more customers.',
+    // title: 'VMC Media | Digital Marketing & AI Automation',
+    title: 'VMC Media | AI Automation & Technology Solutions',
+    // description: 'VMC Media combines digital marketing, AI chatbots, AI voicebots and lead automation to help businesses generate, engage and convert more customers.',
+    description: 'VMC Media combines AI chatbots, AI voicebots, lead automation and custom technology solutions to help businesses generate, engage and convert more customers.',
     creator: '@vmcmedia',
     images: ['https://www.vmcmedia.in/about-vmc-agency.png'],
   },
@@ -126,7 +134,8 @@ export default function RootLayout({
               name: 'VMC Media',
               url: 'https://www.vmcmedia.in/',
               logo: 'https://www.vmcmedia.in/logo-vm.svg',
-              description: 'AI-Powered Digital Marketing & Automation Agency specializing in SEO, Google Ads, AI Chatbots, Voicebots, and Sales Automation.',
+              // description: 'AI-Powered Digital Marketing & Automation Agency specializing in SEO, Google Ads, AI Chatbots, Voicebots, and Sales Automation.',
+              description: 'AI-Powered Automation & Technology Agency specializing in AI Chatbots, Voicebots, Sales Automation, and Custom Software.',
               sameAs: [
                 'https://facebook.com/vmcmedia',
                 'https://instagram.com/vmcmedia',
@@ -162,7 +171,8 @@ export default function RootLayout({
               '@type': 'Website',
               url: 'https://www.vmcmedia.in/',
               name: 'VMC Media',
-              description: 'Digital marketing and AI Automation services for businesses',
+              // description: 'Digital marketing and AI Automation services for businesses',
+              description: 'AI Automation and Technology Solutions for businesses',
               potentialAction: {
                 '@type': 'SearchAction',
                 target: {

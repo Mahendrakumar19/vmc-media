@@ -26,7 +26,8 @@ const projects = [
   },
   {
     title: "Hospital",
-    category: "Digital Marketing & Branding",
+    // category: "Digital Marketing & Branding",
+    category: "AI Automation & Growth",
     image: "/hospital.webp",
     result: "Consistent Inbound Patient Appointments",
     color: "bg-primary",

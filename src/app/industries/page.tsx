@@ -202,7 +202,8 @@ export default function IndustriesPage() {
             />
           </div>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-foreground mb-6 leading-tight">
-            Digital Marketing &amp; AI Automation for{" "}
+            {/* Digital Marketing &amp; AI Automation for{" "} */}
+            AI Automation &amp; Technology Solutions for{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#2cd1a1] to-teal-500">
               Your Industry
             </span>

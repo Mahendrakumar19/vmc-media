@@ -31,7 +31,8 @@ const CTA = () => {
         </h2>
 
         <p className="text-base sm:text-lg text-white/80 max-w-2xl mx-auto leading-relaxed mb-8 font-normal">
-          Let&apos;s discuss your business objectives and identify where digital marketing and AI automation can create measurable opportunities for growth.
+          {/* Let&apos;s discuss your business objectives and identify where digital marketing and AI automation can create measurable opportunities for growth. */}
+          Let&apos;s discuss your business objectives and identify where AI automation and technology solutions can create measurable opportunities for growth.
         </p>
 
         {/* Buttons */}

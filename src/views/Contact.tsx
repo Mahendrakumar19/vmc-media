@@ -129,7 +129,8 @@ const Contact = () => {
     <div className="min-h-screen">
       <SEO 
         title="Contact Us | VMC Media Pvt. Ltd."
-        description="Get in touch with VMC Media. We're here to help you unlock your brand's full potential. Contact us for digital marketing consultation."
+        // description="Get in touch with VMC Media. We're here to help you unlock your brand's full potential. Contact us for digital marketing consultation."
+        description="Get in touch with VMC Media. We're here to help you unlock your brand's full potential. Contact us for AI automation and technology solutions consultation."
         canonical="/contact"
       />      
       {/* Hero Section */}

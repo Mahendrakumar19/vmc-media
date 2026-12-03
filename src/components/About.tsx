@@ -21,13 +21,15 @@ const About = () => {
 
           <div className="space-y-4 text-base sm:text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto mb-8">
             <p>
-              <strong className="text-foreground">VMC Media</strong> is a
-              digital marketing and AI solutions company focused on helping
+              <strong className="text-foreground">VMC Media</strong> is an
+              {/* digital marketing and AI solutions company focused on helping */}
+              AI automation and technology solutions company focused on helping
               businesses strengthen their online presence, generate meaningful
               leads and improve customer engagement.
             </p>
             <p>
-              Our approach combines digital marketing expertise with emerging AI
+              {/* Our approach combines digital marketing expertise with emerging AI */}
+              Our approach combines growth strategy expertise with emerging AI
               technologies to help businesses attract the right audience,
               respond faster and automate repetitive customer interactions.
             </p>

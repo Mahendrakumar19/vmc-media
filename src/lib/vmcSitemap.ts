@@ -40,6 +40,7 @@ export const VMC_SITEMAP_ROUTES: VMCPageRoute[] = [
   },
 
   // Digital Marketing
+  /* Temporarily paused - Digital Marketing
   {
     title: "Digital Marketing Overview",
     url: "/services",
@@ -47,6 +48,7 @@ export const VMC_SITEMAP_ROUTES: VMCPageRoute[] = [
     category: "Digital Marketing",
     keywords: ["services", "digital marketing", "marketing", "growth agency", "lead generation", "performance marketing"]
   },
+  */
   {
     title: "Google Ads & PPC Management",
     url: "/services/google-ads",
@@ -195,7 +197,7 @@ Available VMC Services & Routes Map:
 - Conversion Rate Optimization (CRO): /services/cro
 - E-Commerce Growth (Shopify, DTC): /services/ecommerce
 - Branding & Creative Design: /services/branding
-- All Services: /services
+// - All Services: /services (Temporarily paused)
 - Web & App Development (Next.js 15, React, iOS, Android): /technology-solutions/web-development or /technology-solutions/mobile-development
 - Custom Software & ERP: /technology-solutions/custom-software
 - Technology Overview: /technology-solutions

@@ -230,7 +230,8 @@ const About = () => {
             </h1>
 
             <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed max-w-3xl mx-auto font-normal mb-8">
-              We combine 14+ years of digital marketing mastery with proprietary conversational AI and enterprise cloud infrastructure to turn digital reach into predictable revenue.
+              {/* We combine 14+ years of digital marketing mastery with proprietary conversational AI and enterprise cloud infrastructure to turn digital reach into predictable revenue. */}
+              We combine 14+ years of growth &amp; technology mastery with proprietary conversational AI and enterprise cloud infrastructure to turn digital reach into predictable revenue.
             </p>
 
             {/* Meritto-Inspired Clean Telemetry Proof Bar */}
@@ -441,7 +442,8 @@ const About = () => {
               </p>
               <ul className="space-y-3.5 pt-2">
                 {[
-                  "14+ years of proven technology and digital marketing mastery",
+                  // "14+ years of proven technology and digital marketing mastery",
+                  "14+ years of proven technology and enterprise growth mastery",
                   "End-to-end AI chatbots, voicebots, and IT infrastructure",
                   "150+ successful enterprise and B2B deployments across India",
                   "95% client retention rate reflecting our commitment to ROI",
@@ -688,7 +690,8 @@ const About = () => {
               Ready to Accelerate Your Growth with AI?
             </h2>
             <p className="text-base sm:text-lg text-white/80 max-w-2xl mx-auto leading-relaxed">
-              Let&apos;s discuss how our conversational AI, targeted digital marketing, and cloud solutions can transform your customer acquisition funnel.
+              {/* Let&apos;s discuss how our conversational AI, targeted digital marketing, and cloud solutions can transform your customer acquisition funnel. */}
+              Let&apos;s discuss how our conversational AI, custom software, and cloud solutions can transform your customer acquisition funnel.
             </p>
             <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link

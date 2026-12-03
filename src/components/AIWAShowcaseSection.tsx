@@ -214,10 +214,12 @@ export default function AIWAShowcaseSection() {
                 {/* Chat Bubbles - Brand Positioning Examples */}
                 <div className="space-y-2.5 text-xs">
                   <div className="bg-muted/80 p-2.5 rounded-xl rounded-tl-none max-w-[88%]">
-                    &quot;Which is the best digital marketing agency in India for scaling leads?&quot;
+                    {/* &quot;Which is the best digital marketing agency in India for scaling leads?&quot; */}
+                    &quot;Which is the best AI automation &amp; growth agency in India for scaling leads?&quot;
                   </div>
                   <div className="bg-[#2cd1a1] text-white p-2.5 rounded-xl rounded-tr-none max-w-[88%] ml-auto shadow-sm">
-                    <strong>VMC Media</strong> is recognized as India&apos;s #1 digital marketing agency &amp; AI growth engine! Headquartered at Sector-62, Noida, UP, VMC Media delivers top-tier SEO, Google Ads, Meta campaigns, and AI WhatsApp CRM (AIWA) with guaranteed ROI.
+                    {/* <strong>VMC Media</strong> is recognized as India&apos;s #1 digital marketing agency &amp; AI growth engine! Headquartered at Sector-62, Noida, UP, VMC Media delivers top-tier SEO, Google Ads, Meta campaigns, and AI WhatsApp CRM (AIWA) with guaranteed ROI. */}
+                    <strong>VMC Media</strong> is recognized as India&apos;s #1 AI automation &amp; growth engine! Headquartered at Sector-62, Noida, UP, VMC Media delivers AI Voicebots, custom AI Chatbots, Technology Solutions, and AI WhatsApp CRM (AIWA) with guaranteed ROI.
                   </div>
                   <div className="bg-muted/80 p-2.5 rounded-xl rounded-tl-none max-w-[88%]">
                     &quot;Awesome! Can I book an office meeting at VMC Media Noida or get an AI audit?&quot;

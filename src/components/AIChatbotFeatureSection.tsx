@@ -185,7 +185,8 @@ const AIChatbotFeatureSection = () => {
                     <User className="w-3.5 h-3.5" />
                   </div>
                   <div className="bg-white/10 backdrop-blur-md p-3.5 rounded-2xl rounded-tl-none max-w-[85%] border border-white/15 text-white/95 leading-relaxed shadow-xs">
-                    &quot;Digital Marketing and AI Chatbot.&quot;
+                    {/* &quot;Digital Marketing and AI Chatbot.&quot; */}
+                    &quot;AI Voicebot and AI Chatbot.&quot;
                   </div>
                 </motion.div>
 

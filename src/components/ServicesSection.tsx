@@ -1,11 +1,12 @@
 'use client';
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faBullhorn, faRobot, faMicrophone, faMicrochip, faCircleCheck } from "@fortawesome/free-solid-svg-icons";
+import { /* faBullhorn, */ faRobot, faMicrophone, faMicrochip, faCircleCheck } from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
 
 const ServicesSection = () => {
   const cards = [
+    /* Temporarily paused - Digital Marketing
     {
       title: "DIGITAL MARKETING",
       icon: faBullhorn,
@@ -21,6 +22,7 @@ const ServicesSection = () => {
       btnText: "Explore Digital Marketing →",
       btnLink: "/services"
     },
+    */
     {
       title: "AI CHATBOT",
       icon: faRobot,
@@ -78,12 +80,13 @@ const ServicesSection = () => {
             Solutions Built for Business Growth
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-            We combine digital marketing, lead generation and AI automation to help businesses build a stronger digital presence and create more meaningful customer interactions.
+            {/* We combine digital marketing, lead generation and AI automation to help businesses build a stronger digital presence and create more meaningful customer interactions. */}
+            We combine lead generation, custom software engineering and AI automation to help businesses build a stronger digital presence and create more meaningful customer interactions.
           </p>
         </div>
 
-        {/* 4 Cards Grid - Streamlined: Title, One-line Description & Direct Link */}
-        <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
+        {/* 3 Cards Grid (was md:grid-cols-2 for 4 cards; temporarily 3 while Digital Marketing is paused) */}
+        <div className="grid md:grid-cols-3 gap-6 sm:gap-8">
           {cards.map((card, idx) => (
             <div 
               key={idx}

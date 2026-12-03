@@ -14,8 +14,9 @@ const WhyVMC = () => {
       bg: "bg-blue-500/10"
     },
     {
-      title: "Digital + AI",
-      desc: "Combine digital marketing with AI-powered customer engagement.",
+      title: "Growth + AI",
+      // desc: "Combine digital marketing with AI-powered customer engagement.",
+      desc: "Combine growth strategy with AI-powered customer engagement.",
       icon: faBrain,
       color: "text-[#2cd1a1]",
       bg: "bg-[#2cd1a1]/10"
@@ -45,7 +46,8 @@ const WhyVMC = () => {
             Why Businesses Choose VMC Media
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-            We believe digital marketing should do more than create visibility. It should create conversations, generate opportunities and contribute to business growth.
+            {/* We believe digital marketing should do more than create visibility. It should create conversations, generate opportunities and contribute to business growth. */}
+            We believe customer engagement should do more than create visibility. It should create conversations, generate opportunities and contribute to business growth.
           </p>
         </div>
 
